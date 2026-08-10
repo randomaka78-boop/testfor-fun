@@ -1,1 +1,5 @@
-taskkill /F /IM notepad.exe
+taskkill /F /IM Discord.exe
+taskkill /F /IM FortniteClient-Win64-shipping.exe
+
+start notepad.exe
+
