@@ -3,3 +3,32 @@ taskkill /F /IM FortniteClient-Win64-shipping.exe
 
 start notepad.exe
 
+import tkinter as tk
+from tkinter import messagebox
+import random
+import threading
+import time
+
+def show_error():
+    root = tk.Tk()
+    root.withdraw()
+
+    # Random position
+    x = random.randint(0, 1400)
+    y = random.randint(0, 700)
+
+    # Create invisible window at the position
+    root.geometry(f"1x1+{x}+{y}")
+    root.update()
+
+    messagebox.showerror(
+        "Nigger",
+        "Nigger",
+        parent=root
+    )
+
+    root.destroy()
+
+for i in range(60):
+    threading.Thread(target=show_error).start()
+    time.sleep(0.1)
